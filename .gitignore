@@ -1,0 +1,11 @@
+*.gguf
+*.bin
+*.safetensors
+*.tar.gz
+__pycache__/
+*.pyc
+.DS_Store
+.env
+checkpoints/
+out/
+.tools/

@@ -1,6 +1,6 @@
 # Infinite Book of Answers (Qwen3-4B / Qwen3-1.7B LoRA -> GGUF)
 # Replace filename below if you export Qwen3-1.7B or Q8_0.
-FROM ./answer-book-qwen3-4b-v4.1-Q4_K_M.gguf
+FROM ./answer-book-qwen3-4b-v5-Q4_K_M.gguf
 
 # Zero-thinking oracle template: starts generating the answer on token #1.
 # System messages are intentionally ignored by this template so external system

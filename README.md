@@ -1,6 +1,6 @@
 # Infinite Book of Answers (无限答案之书)
 
-[Live Demo](https://shuoh.me/) · [Model Weights (Hugging Face)](https://huggingface.co/project-tharsis/infinite-book-of-answers-4b) · [Design Spec](./SPEC.md) · [Eval Report](./EVAL_REPORT.md)
+[Live Demo](https://shuoh.me/) · [Model Weights (Hugging Face)](https://huggingface.co/project-tharsis/infinite-book-of-answers-4b) · [Design Spec](./SPEC.md) · [Eval Report](./EVAL_REPORT.md) · [Visual Sibling (Infinite Book of Images)](https://github.com/project-tharsis/infinite-book-of-images)
 
 An ultra-fast, local-first small language model fine-tuned from `Qwen/Qwen3-4B` into an **infinite Book of Answers**.
 
